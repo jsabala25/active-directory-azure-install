@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://i.imgur.com/pU5A58S.png" alt="Microsoft Active Directory Logo"/>
+</p>
+
   <h1>Active Directory Lab — Azure VM &amp; User Provisioning</h1>
       <p><strong>Summary:</strong> Provision an Azure Windows Server VM, install Active Directory Domain Services (AD DS), promote the VM to a Domain Controller (DC), create an Organizational Unit (OU), and provision a domain user.</p>
     </header>
